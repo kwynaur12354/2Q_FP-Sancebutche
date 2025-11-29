@@ -1,0 +1,257 @@
+/* Centers all text and adds smooth animations */
+* {
+  text-align: center;
+  transition: all 0.3s;
+}
+
+/* Sets main font and background color */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: rgb(240, 245, 250); /* softer light blue-gray */
+  color: rgb(30, 30, 30);
+}
+
+/* Controls the main container width */
+.main {
+  width: 90%;
+  margin: auto;
+  padding-top: 20px;
+}
+
+/* Creates sticky top navigation bar */
+.nav {
+  position: sticky;
+  top: 0;
+  background-color: rgb(25, 55, 80); /* deeper navy for harmony */
+  padding: 15px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+/* Styles navigation links */
+.nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+/* Adds hover highlight to nav links */
+.nav a:hover {
+  color: rgb(255, 165, 70); /* warm golden accent */
+  transform: scale(1.1);
+}
+
+/* Styles the Donate button */
+.nav button {
+  background-color: rgb(255, 140, 0);
+  color: white;
+  border: none;
+  padding: 7px 20px;
+  cursor: pointer;
+  float: right;
+  font-weight: bold;
+}
+
+/* Enlarges and brightens button on hover */
+.nav button:hover {
+  background-color: rgb(255, 175, 80);
+  transform: scale(1.05);
+}
+
+/* Creates the large image section at the top */
+.hero {
+  background-image: url(https://c.files.bbci.co.uk/156EE/production/_113309778_gettyimages-524903696.jpg);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-style: italic;
+  margin-bottom: 30px;
+  border-radius: 8px;
+}
+
+/* Slight overlay effect on hover */
+.hero:hover {
+  background-color: rgba(0,0,0,0.2);
+}
+
+/* Styles the hero text */
+.hero-text {
+  font-size: 40px;
+  font-weight: bold;
+  text-shadow: 2px 2px 8px black;
+}
+
+/* Hero text hover zoom */
+.hero-text:hover {
+  transform: scale(1.05);
+}
+
+/* Styles the quote text box */
+.quote {
+  margin: 30px auto;
+  font-style: italic;
+  font-size: 20px;
+  background-color: rgb(255, 245, 230); /* soft peach for warmth */
+  padding: 15px 20px;
+  border-radius: 8px;
+  max-width: 700px;
+}
+
+/* Lifts the quote when hovered */
+.quote:hover {
+  transform: translateY(-5px);
+}
+
+/* Styles the Learn More button */
+.learn-button {
+  background-color: rgb(255, 140, 0);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  margin: 20px 0 50px 0;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+/* Adds hover glow and zoom */
+.learn-button:hover {
+  background-color: rgb(255, 165, 50);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Creates the About section background */
+.about-section {
+  text-align: left;
+  margin: 40px 0;
+  background-color: rgb(210, 230, 255); /* soft sky blue */
+  padding: 30px 20px;
+  border-radius: 10px;
+}
+
+/* Aligns image + text side by side */
+.about-box {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Lifts the whole section on hover */
+.about-box:hover {
+  transform: translateY(-5px);
+}
+
+/* Styles the About image */
+.about-image img {
+  width: 250px;
+  height: 150px;
+  background-color: rgb(220, 220, 220);
+  border-radius: 8px;
+}
+
+/* Zooms image on hover */
+.about-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Styles About title */
+.about-text h2 {
+  margin-top: 0;
+  color: rgb(25, 55, 80);
+}
+
+/* Styles About paragraph */
+.about-text p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+/* Creates dark feature box container */
+.features {
+  margin: 50px 0;
+  background-color: rgb(25, 55, 80);
+  padding: 30px 20px;
+  border-radius: 10px;
+  color: white; /* makes text visible */
+}
+
+/* Styles feature title */
+.features h2 {
+  font-weight: bold;
+  color: rgb(255, 200, 120); /* soft golden-yellow */
+}
+
+/* Zoom effect on hover */
+.features h2:hover {
+  transform: scale(1.05);
+}
+
+/* Styles feature paragraph text */
+.features p {
+  line-height: 1.6;
+}
+
+/* Aligns cards side by side */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 0;
+}
+
+/* Styles each card */
+.card {
+  border: 1px solid rgb(204, 204, 204);
+  width: 250px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+/* Lifts card on hover */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Styles card titles */
+.card h3 {
+  font-weight: bold;
+  color: rgb(25, 55, 80);
+}
+
+/* Styles card links */
+.card a {
+  color: rgb(255, 140, 0);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hover effect for links */
+.card a:hover {
+  color: rgb(255, 165, 50);
+}
+
+/* Styles footer background and text */
+.footer {
+  font-size: 12px;
+  color: white;
+  margin-top: 50px;
+  background-color: rgb(25, 55, 80);
+  padding: 20px;
+  border-radius: 5px 5px 0 0;
+}
+
+/* Styles footer accent color */
+.footer span {
+  color: rgb(255, 165, 70);
+  margin: 0 15px;
+}

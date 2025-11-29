@@ -1,0 +1,222 @@
+/* Centers all text and adds smooth animations */
+* {
+  text-align: center;
+  transition: all 0.3s;
+}
+
+/* Sets main font and background color */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: rgb(240, 245, 250); /* softer light blue-gray */
+  color: rgb(30, 30, 30);
+}
+
+/* Controls the main container width */
+.main {
+  width: 90%;
+  margin: auto;
+  padding-top: 20px;
+}
+
+/* Creates sticky top navigation bar */
+.nav {
+  position: sticky;
+  top: 0;
+  text-align: center;
+  background-color: rgb(25, 55, 80); /* deeper navy for harmony */
+  padding: 15px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+/* Styles navigation links */
+.nav a {
+  margin: 0 15px;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+/* Adds hover highlight to nav links */
+.nav a:hover {
+  color: rgb(255, 165, 70); /* warm golden accent */
+  transform: scale(1.1);
+}
+
+/* Styles the Donate button */
+.nav button {
+  background-color: rgb(255, 140, 0);
+  color: white;
+  border: none;
+  padding: 7px 20px;
+  cursor: pointer;
+  float: right;
+  font-weight: bold;
+}
+
+/* Enlarges and brightens button on hover */
+.nav button:hover {
+  background-color: rgb(255, 175, 80);
+  transform: scale(1.05);
+}
+
+.hero {
+  background-image: url('donate.png');
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-size: 42px;     
+  font-weight: bold;   
+  font-style: italic;
+
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+
+  margin-bottom: 30px;
+  border-radius: 8px;
+}
+
+h1, h2 {
+  font-weight: bold;
+}
+
+section {
+  padding: 30px 50px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 40px;
+  background-color: rgb(25, 55, 80);
+  color: white;
+  border-bottom: 1px solid #ccc;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.nav a:hover {
+  color: orange;
+  transform: translateY(-3px);
+}
+
+.nav button {
+  padding: 7px 15px;
+  background: orange;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.nav button:hover {
+  background: rgb(255, 160, 50);
+  transform: scale(1.05);
+}
+.local-focus {
+      margin: 40px;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .local-focus h2 {
+      color: rgb(23, 47, 66);
+      margin-bottom: 10px;
+    }
+
+    /* Style all local focus <p> blocks */
+    .local-focus .focus-box {
+        background: #f0f0f0;
+        padding: 15px 20px;
+         border-radius: 6px;
+        margin-bottom: 20px;
+        transition: 0.3s ease;
+        cursor: pointer;
+    }
+
+    /* Hover enlarges the specific paragraph */
+    .local-focus .focus-box:hover {
+         transform: scale(1.05);
+         background: #e5e5e5;
+         box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    /* Blog Cards */
+    .blog-cards {
+      display: flex;
+      gap: 20px;
+      justify-content: space-around;
+      margin: 20px 40px;
+      flex-wrap: wrap;
+    }
+
+    .blog-card {
+      flex: 1 1 30%;
+      background-color: rgb(47, 101, 145);
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 150px;  /* adjust as needed */
+      object-fit: cover; /* crops image nicely */
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .blog-card h3 {
+      font-size: 18px;
+      margin-bottom: 5px;
+      color: rgb(23, 47, 66);
+    }
+
+    .blog-card p {
+      font-size: 14px;
+    }
+
+    .blog-card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: rgb(255, 140, 0);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .blog-card a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 60px;
+      padding: 20px;
+      background-color: rgb(23, 47, 66);
+      color: white;
+      text-align: center;
+      font-size: 14px;
+    }
+    .footer span {
+      margin: 0 10px;
+    }
